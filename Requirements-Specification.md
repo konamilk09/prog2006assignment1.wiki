@@ -1,5 +1,3 @@
-Welcome to the prog2006assignment1 wiki!
-
 # Requirements Specification
 This project is a module for visualising and analysing Go game problems.
 This project will represents the game state and the stones on the board in a window with graphics.
