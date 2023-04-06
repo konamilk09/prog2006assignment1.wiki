@@ -21,4 +21,12 @@ Testing is not implemented.
 - Good documentation quality: Contain a readme. Comprehensive but short and concise. 
   
 
+## show and tell video
+It is a short video because github only allow file less than 10MB.
+
+https://user-images.githubusercontent.com/83947560/230507745-24dc6466-f6d2-484e-853b-4caceaee763b.mp4
+
+https://user-images.githubusercontent.com/83947560/230507761-3a44d406-407a-4ab8-ba20-3c938f9ba3d4.mp4
+
+
 
